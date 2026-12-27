@@ -58,5 +58,28 @@ The main objective of RIDEX is to apply Python programming concepts such as OOP,
 - GPS-based location tracking.
 - Graphical user interface.
 
+## Application Screenshots
+
+### 1. Main Menu
+![RIDEX Main Menu](screenshots/Main_Menu.png)
+
+### 2. Passenger Login
+![Passenger Login](screenshots/passenger_login.png)
+
+### 3. Ride Booking
+![Ride Booking](screenshots/booking_ride.png)
+
+### 4. Confirm & Assigning ride to Captain
+![Captain Dashboard](screenshots/confirm&assign_ride.png)
+
+### 5. Accepting Ride
+![Ride Completion](screenshots/accepting_ride.png)
+
+### 6. Completing Ride
+![Ride Completion](screenshots/completing_ride.png)
+
+### 7. Admin Menu
+![Admin Dashboard](screenshots/admin_menu.png)
+
 
 **RIDEX – Making Bike Ride Management Simple with Python.**
