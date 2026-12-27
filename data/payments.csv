@@ -1,0 +1,2 @@
+payment_id,ride_id,amount,payment_status
+PAY103,R103,200.0,Pending

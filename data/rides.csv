@@ -1,0 +1,4 @@
+ride_id,passenger_id,captain_id,pickup,destination,distance,fare,status
+R101,P101,Pending,vijayawada,guntur,35,350,Pending
+R102,P101,Pending,guntur,vijaywada,35,350,Pending
+R103,P103,C101,vijayawada,Vuyyuru,20,200,Completed
